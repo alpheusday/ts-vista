@@ -12,7 +12,8 @@ minimumReleaseAge: 1440
 
 minimumReleaseAgeExclude:
     # config
-    - "@apst/biome"
+    - "@apst/oxfmt"
+    - "@apst/oxlint"
     - "@apst/tsconfig"
     - "@apst/tsdown"
     # tsdown

@@ -39,11 +39,11 @@ const keys2: Keys2 = omit(keys, ["a", "b"]);
 
 ### T
 
-`T` *extends* `object`
+`T` _extends_ `object`
 
 ### K
 
-`K` *extends* keyof `T`[]
+`K` _extends_ keyof `T`[]
 
 ## Parameters
 

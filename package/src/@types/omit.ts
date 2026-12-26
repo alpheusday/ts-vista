@@ -1,6 +1,5 @@
 /**
- * Construct a type with the properties of T
- * except for those in type K.
+ * Construct a type with the properties of T except for those in type K.
  *
  * ### Example
  *
@@ -8,9 +7,9 @@
  * import type { Omit } from "ts-vista";
  *
  * type T = {
- *   a: string;
- *   b: number;
- *   c: boolean;
+ *     a: string;
+ *     b: number;
+ *     c: boolean;
  * };
  *
  * // D1 = { b: number; c: boolean; }

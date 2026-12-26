@@ -39,4 +39,4 @@ type O3 = Partial<T, "a" | "b">;
 
 ### K
 
-`K` *extends* keyof `T` = keyof `T`
+`K` _extends_ keyof `T` = keyof `T`

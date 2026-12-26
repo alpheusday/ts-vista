@@ -17,9 +17,7 @@ describe("Pick function tests", (): void => {
             c: 3,
         };
 
-        const obj2: Obj2 = pick(obj1, [
-            "a",
-        ]);
+        const obj2: Obj2 = pick(obj1, ["a"]);
 
         expect(obj2).toEqual({
             a: 1,
@@ -41,10 +39,7 @@ describe("Pick function tests", (): void => {
             c: 3,
         };
 
-        const obj2: Obj2 = pick(obj1, [
-            "a",
-            "b",
-        ]);
+        const obj2: Obj2 = pick(obj1, ["a", "b"]);
 
         expect(obj2).toEqual({
             a: 1,

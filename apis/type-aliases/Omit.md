@@ -17,9 +17,9 @@ except for those in type K.
 import type { Omit } from "ts-vista";
 
 type T = {
-  a: string;
-  b: number;
-  c: boolean;
+    a: string;
+    b: number;
+    c: boolean;
 };
 
 // D1 = { b: number; c: boolean; }
@@ -37,4 +37,4 @@ type D2 = Omit<T, "a" | "b">;
 
 ### K
 
-`K` *extends* keyof `T`
+`K` _extends_ keyof `T`

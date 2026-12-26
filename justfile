@@ -1,8 +1,8 @@
 set shell := ["bash", "-cu"]
 set windows-shell := ["pwsh", "-Command"]
 
-biome := "pnpm exec biome"
-tsc := "pnpm exec tsc"
+oxfmt := "pnpm exec oxfmt"
+oxlint := "pnpm exec oxlint"
 tsdown := "pnpm exec tsdown"
 vitest := "pnpm exec vitest"
 typedoc := "pnpm exec typedoc"
@@ -24,33 +24,22 @@ i:
 
 # Format code
 fmt:
-    {{biome}} check --write .
+    {{oxfmt}}
 
 # Lint code with ls-lint
 ls-lint:
     ls-lint -config ./.ls-lint.yaml
 
 # Lint code with ls-lint
-lslint:
-    just ls-lint
+lslint: ls-lint
 
 # Lint code with typos-cli
 typos:
     typos
 
-# Lint with TypeScript Compiler
-tsc:
-    cd ./{{pkg}} && {{tsc}} --noEmit
-
-# Lint code
+# Lint code with type check
 lint:
-    just lslint
-    just typos
-    just tsc
-
-# Lint code with Biome
-lint-biome:
-    {{biome}} lint .
+    {{oxlint}} --fix --fix-suggestions --fix-dangerously
 
 # Build package
 build:
@@ -61,11 +50,7 @@ test:
     cd ./{{tst}} && {{vitest}} run
 
 # Check code
-check:
-    just fmt
-    just lint
-    just build
-    just test
+check: build fmt ls-lint typos lint test
 
 # Generate APIs documentation
 api:
@@ -92,8 +77,7 @@ clean-linux:
     rm -rf ./{{pkg}}/dist
 
 # Clean builds (macOS)
-clean-macos:
-    just clean-linux
+clean-macos: clean-linux
 
 # Clean builds (Windows)
 clean-windows:
@@ -112,8 +96,7 @@ clean-all-linux:
     rm -rf ./node_modules
 
 # Clean everything (macOS)
-clean-all-macos:
-    just clean-all-linux
+clean-all-macos: clean-all-linux
 
 # Clean everything (Windows)
 clean-all-windows:

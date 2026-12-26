@@ -16,18 +16,18 @@ Extract from T those types that are assignable to U.
 import type { Extract } from "ts-vista";
 
 type T1 = {
-  type: "a";
-  name: string;
+    type: "a";
+    name: string;
 };
 
 type T2 = {
-  type: "b";
-  age: number;
+    type: "b";
+    age: number;
 };
 
 type T3 = {
-  type: "c";
-  color: string;
+    type: "c";
+    color: string;
 };
 
 type T4 = T1 | T2 | T3;
@@ -49,4 +49,4 @@ type P2B = Extract<T4, { type: "a" } | { type: "b" }>;
 
 ### U
 
-`U` *extends* `Partial`\<`T`\>
+`U` _extends_ `Partial`\<`T`\>

@@ -16,13 +16,13 @@ Make all properties in T visible.
 import type { Format } from "ts-vista";
 
 type T1 = {
-  a: string;
-  b: number;
+    a: string;
+    b: number;
 };
 
 type T2 = {
-  c: string;
-  d: number;
+    c: string;
+    d: number;
 };
 
 // F = { a: string; b: number; c: string; d: number; }

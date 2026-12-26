@@ -7,18 +7,18 @@
  * import type { Exclude } from "ts-vista";
  *
  * type T1 = {
- *   type: "a";
- *   name: string;
+ *     type: "a";
+ *     name: string;
  * };
  *
  * type T2 = {
- *   type: "b";
- *   age: number;
+ *     type: "b";
+ *     age: number;
  * };
  *
  * type T3 = {
- *   type: "c";
- *   color: string;
+ *     type: "c";
+ *     color: string;
  * };
  *
  * type T4 = T1 | T2 | T3;
@@ -31,8 +31,7 @@
  * type D2A = Exclude<T4, T1 | T2>;
  * type D2B = Exclude<
  *     T4,
- *     | { type: "a"; name: string }
- *     | { type: "b"; age: number }
+ *     { type: "a"; name: string } | { type: "b"; age: number }
  * >;
  * ```
  */
