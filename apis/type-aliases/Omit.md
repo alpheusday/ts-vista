@@ -6,10 +6,9 @@
 type Omit<T, K> = { [KY in keyof T as KY extends K ? never : KY]: T[KY] };
 ```
 
-Defined in: [@types/omit.ts:23](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/@types/omit.ts#L23)
+Defined in: [@types/omit.ts:22](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/@types/omit.ts#L22)
 
-Construct a type with the properties of T
-except for those in type K.
+Construct a type with the properties of T except for those in type K.
 
 ### Example
 

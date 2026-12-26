@@ -6,7 +6,7 @@
 type Extract<T, U> = T extends U ? T : never;
 ```
 
-Defined in: [@types/extract.ts:35](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/@types/extract.ts#L35)
+Defined in: [@types/extract.ts:35](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/@types/extract.ts#L35)
 
 Extract from T those types that are assignable to U.
 

@@ -6,7 +6,7 @@
 type Readonly<T, K> = Omit<T, K> & Readonly<Pick<T, K>>;
 ```
 
-Defined in: [@types/readonly.ts:31](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/@types/readonly.ts#L31)
+Defined in: [@types/readonly.ts:31](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/@types/readonly.ts#L31)
 
 Make properties in T readonly.
 

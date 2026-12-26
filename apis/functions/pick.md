@@ -6,7 +6,7 @@
 function pick<T, K>(object, keys): Pick<T, K[number]>;
 ```
 
-Defined in: [functions/pick.ts:28](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/functions/pick.ts#L28)
+Defined in: [functions/pick.ts:28](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/functions/pick.ts#L28)
 
 From `object`, pick a set of properties whose keys are in `keys`.
 
@@ -40,7 +40,7 @@ const keys2: Keys2 = pick(keys, ["a", "b"]);
 
 ### K
 
-`K` _extends_ keyof `T`[]
+`K` _extends_ (keyof `T`)[]
 
 ## Parameters
 

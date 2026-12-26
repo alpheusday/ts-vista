@@ -6,7 +6,7 @@
 type Partial<T, K> = Omit<T, K> & Partial<Pick<T, K>>;
 ```
 
-Defined in: [@types/partial.ts:27](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/@types/partial.ts#L27)
+Defined in: [@types/partial.ts:27](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/@types/partial.ts#L27)
 
 Make properties in T optional.
 

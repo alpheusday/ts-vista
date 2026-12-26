@@ -6,10 +6,10 @@
 function omit<T, K>(object, keys): Omit<T, K[number]>;
 ```
 
-Defined in: [functions/omit.ts:33](https://github.com/alpheusday/ts-vista/blob/32bd0a1381c46235c59319451c0b59ee6b065259/package/src/functions/omit.ts#L33)
+Defined in: [functions/omit.ts:33](https://github.com/alpheusday/ts-vista/blob/1ba6146e29fd83f33e419a92e4cb6edea17b3886/package/src/functions/omit.ts#L33)
 
-Construct an object with the properties of `object`
-except for those in `keys`.
+Construct an object with the properties of `object` except for those in
+`keys`.
 
 ### Example
 
@@ -43,7 +43,7 @@ const keys2: Keys2 = omit(keys, ["a", "b"]);
 
 ### K
 
-`K` _extends_ keyof `T`[]
+`K` _extends_ (keyof `T`)[]
 
 ## Parameters
 
