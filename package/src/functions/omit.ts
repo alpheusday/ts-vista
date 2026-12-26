@@ -3,8 +3,8 @@ import type { Omit } from "#/@types/omit";
 import { split } from "#/functions/split";
 
 /**
- * Construct an object with the properties of `object`
- * except for those in `keys`.
+ * Construct an object with the properties of `object` except for those in
+ * `keys`.
  *
  * ### Example
  *
